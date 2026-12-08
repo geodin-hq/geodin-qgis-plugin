@@ -1,3 +1,10 @@
+# Version __4.1.2.2650__ (12/2026)
+
+* Changes
+  * help: website www.geodin.com instead of www.geodin.de
+  * help: appendix 7 (Oracle databases) in the same layout as the other chapters, 7.1-7.3 in the table of contents
+  * help sources as Markdown in help/src (de/en), PDFs built with help/src/build_help.py
+
 # Version __4.1.1.2648__ (11/2026)
 
 * Changes

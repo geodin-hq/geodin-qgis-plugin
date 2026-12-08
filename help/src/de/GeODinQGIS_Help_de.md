@@ -18,7 +18,7 @@ toc-title: Inhalt
 |---------|---------|--------|-----------|
 | 0.0     | 08/2023 | EbJo   | GeoDinQGIS-Hilfe erstellt |
 | 1.0     | 10/2026 | RoSc   | Überarbeitet für GeoDinQGIS 4.0 (QGIS 4/Qt6 und QGIS 3): neue Icons, Schreibweise GeoDin, DDX automatisch laden, Prüfung und Registrierung des GeoDin-COM-Servers, Statusanzeige, Einfachauswahl im Explorer, Icon-Übersicht im Anhang |
-| 4.1.1.2648 | 12/2026 | RoSc   | Anhang Oracle-Datenbanken, Webadresse www.geodin.com |
+| 4.1.2.2650 | 12/2026 | RoSc   | Anhang Oracle-Datenbanken, Webadresse www.geodin.com |
 :::
 
 # Allgemein
