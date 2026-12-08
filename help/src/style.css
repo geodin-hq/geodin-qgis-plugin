@@ -1,0 +1,104 @@
+/* GeoDinQGIS help - layout of the PDF (WeasyPrint)
+   Colours and sizes follow the former Writer/Word layout. */
+
+@page {
+  size: A4;
+  margin: 62pt 56.7pt 58pt 56.7pt;
+  @top-center { content: element(header); width: 100%; vertical-align: bottom; }
+  @bottom-center { content: element(footer); width: 100%; vertical-align: top; }
+}
+
+html { font-family: Calibri, Carlito, sans-serif; font-size: 10.5pt; line-height: 1.22; color: #000; }
+body { margin: 0; }
+
+/* ---------- header / footer (running elements) ---------- */
+#header { position: running(header); height: 22pt; border-bottom: 0.5pt solid #bfbfbf;
+          margin-bottom: 11pt; }
+#header img { float: left; margin-top: -8pt; width: 22pt; height: 22pt; }
+#header div { margin-right: 22pt; text-align: center; font-weight: bold; font-size: 10pt; color: #1f4e79; padding-top: 1pt; }
+#footer { position: running(footer); border-top: 0.5pt solid #bfbfbf; margin-top: 3pt; height: 30pt; }
+#footer div { margin-left: 45pt; text-align: center; font-size: 8pt; padding-top: 14pt; color: #7f7f7f; }
+#footer a { color: #0563c1; text-decoration: underline; }
+#footer .sep { padding: 0 0.6em; }
+#footer img { float: right; margin-top: 4pt; width: 45pt; }
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- title page and table of contents ---------- */
+.title { font-size: 22pt; font-weight: bold; color: #1f4e79; margin: 6pt 0 0 0; line-height: 1.2; }
+.subtitle { font-size: 13pt; color: #4f81bd; margin: 2pt 0 14pt 0; }
+.toc-title, h1.unnumbered { font-size: 14pt; font-weight: bold; color: #4f81bd; margin: 0 0 6pt 0; }
+#toc ul { list-style: none; margin: 0; padding: 0; }
+#toc li { margin: 0; }
+#toc a { display: block; }
+#toc a::after { content: leader('.') target-counter(attr(href), page); }
+#toc .l2 { padding-left: 14pt; }
+#toc .l3 { padding-left: 28pt; }
+#toc .num { padding-right: 0.3em; }
+
+/* ---------- headings ---------- */
+h1, h2, h3, h4 { break-after: avoid; font-weight: normal; }
+h1 { font-size: 16pt; color: #4f81bd; margin: 0 0 12pt 0; break-before: page; }
+h2 { font-size: 13pt; margin: 14pt 0 6pt 0; }
+h1 .num, h2 .num { display: inline-block; width: 28pt; }
+h3 { font-size: 11pt; font-weight: bold; color: #1f4e79; margin: 16pt 0 4pt 0; }
+h4 { font-size: 10.5pt; font-weight: bold; color: #595959; margin: 8pt 0 3pt 0; }
+h1 + h2 { margin-top: 0; }
+h1.unnumbered { break-before: page; }
+h4, .unlisted { bookmark-level: none; }
+
+p { margin: 0 0 6pt 0; }
+strong { font-weight: bold; }
+code, pre { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 9pt; }
+pre { margin: 2pt 0 3pt 18pt; white-space: pre-wrap; line-height: 1.3; }
+
+/* ---------- lists ---------- */
+ul, ol { margin: 0 0 6pt 0; padding-left: 36pt; }
+ul { list-style-type: "–\2003"; }
+ul > li { padding-left: 0; }
+li { margin: 0 0 3pt 0; padding-left: 0; }
+ul ul { margin: 3pt 0 0 0; padding-left: 27pt; }
+ul ul { list-style-type: "•\2003"; }
+li > p { margin: 0 0 3pt 0; }
+ol { list-style-type: decimal; }
+
+/* ---------- figures and images ---------- */
+figure { margin: 4pt 0 8pt 0; text-align: center; break-inside: avoid; }
+figure img { display: block; margin: 0 auto; }
+figcaption { font-style: italic; font-size: 9pt; color: #595959; margin-top: 1pt; }
+img.center { display: block; margin: 4pt auto 6pt auto; }
+img.inline { height: 10pt; width: 10pt; vertical-align: -1pt; }
+
+/* ---------- definition lists: buttons / symbols with icon ---------- */
+dl { margin: 6pt 0 8pt 0; }
+dt { font-weight: bold; margin: 0 0 0 40pt; break-after: avoid; }
+dt img { float: left; margin-left: -30pt; width: 15pt; height: 15pt; }
+dd { margin: 0 0 7pt 40pt; }
+dd p { margin: 0 0 1pt 0; }
+dt + dt { margin-top: 7pt; }
+
+/* ---------- tables ---------- */
+table { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt 0; }
+table col { width: auto !important; }
+th, td { border: 0.5pt solid #bfbfbf; padding: 3pt 5pt; vertical-align: middle; text-align: left; }
+th { background: #dce6f2; font-weight: bold; }
+tr { break-inside: avoid; }
+td:first-child { white-space: nowrap; }
+.plain table { width: auto; margin: 0 auto 8pt auto; }
+.plain th, .plain td { border: none; background: none; text-align: center; vertical-align: top; padding: 0 22pt; }
+.versions td:nth-child(-n+3) { white-space: nowrap; }
+.icons td, .icons th { padding-top: 1.5pt; padding-bottom: 1.5pt; }
+.icons td:first-child { width: 30pt; text-align: center; }
+.icons img.inline { width: 12pt; height: 12pt; }
+
+/* ---------- boxes: caution, note, new ---------- */
+.caution, .note, .new { margin: 8pt 0 14pt 0; padding: 4pt 10pt 4pt 10pt; border-left: 3pt solid; break-inside: avoid; }
+.caution { background: #fdecea; border-color: #c00000; }
+.note { background: #e8eef7; border-color: #1f4e79; }
+.new { background: #e8f5e9; border-color: #2e7d32; }
+.caution > p:first-child, .note > p:first-child, .new > p:first-child { font-weight: bold; margin-bottom: 2pt; }
+.caution > p:first-child { color: #c00000; }
+.note > p:first-child { color: #1f4e79; }
+.new > p:first-child { color: #2e7d32; }
+.caution p, .note p, .new p { margin-bottom: 3pt; }
+.note table { background: #fff; }
